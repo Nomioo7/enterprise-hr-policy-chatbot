@@ -1,0 +1,29 @@
+# Core Framework
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pydantic
+
+# LangChain & RAG
+langchain
+langchain-community
+langchain-core
+langchain-groq
+
+# PDF & Text Processing
+pypdf
+unstructured
+tiktoken
+
+# Embeddings
+sentence-transformers
+
+# Vector Databases
+faiss-cpu
+chromadb
+
+# Utilities
+numpy
+pandas
+requests
